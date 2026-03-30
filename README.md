@@ -149,6 +149,8 @@ The pipeline implements the methodology from the paper exactly:
 
 ---
 
+***NOTE:** The results in the output directory in the repo are those obtained by running the files in the src directory. The ipynb files are kept for educational purposes*  
+
 ## Paper Reference
 
 > Curran-Sebastian J, Morgenstern C, Juul J, et al.
